@@ -67,7 +67,7 @@ Then power OFF **normally** with the switch, restart, and check **Photo Style â†
 
 **This modifies real camera memory and bypasses the normal DMW-SFU1 activation flow.** It may void warranties, conflict with licensing terms or local rules, and could leave the body unstable or corrupted. No reliable reversal or universal recovery procedure is known. A `DSCâ†’SD` ROM backup is a precaution, **not** a guaranteed restoration mechanism. Only tested observations for GH5 2.7 are documented. You accept all hardware and legal responsibility for using these commands.
 
-The second write makes the V-Log menu entry live; the earlier `0x05F0F2CC` write is associated with persistence. The mechanism storing the setting is **unknown**;we have *not* proven this writes EEPROM specifically.
+The second write makes the V-Log menu entry live;  the earlier `0x05F0F2CC` write is associated with persistence. The mechanism storing the setting is **unknown**; we have *not* proven this writes EEPROM specifically.
 
 ## Contents
 
